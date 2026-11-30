@@ -1,0 +1,11 @@
+{
+  "name": "insert-disk-404",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 1997-inspired interactive HTTP 404 recovery console for the haX.baby 404 Hackathon.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node -e \"console.log('No build step required.')\""
+  }
+}

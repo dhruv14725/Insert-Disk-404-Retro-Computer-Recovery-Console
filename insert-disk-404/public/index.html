@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a1a16">
+  <title>Insert Disk 404 — Recovery Console</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><span>DC SYSTEMS • MODEL 97X</span><span class="led"><i></i> POWER</span></header>
+    <section class="screen" aria-labelledby="title">
+      <div class="bootline">BOOT ROM v2.7.04 <span>MEMORY TEST: 640K OK</span></div>
+      <div class="brand"><span class="disk">▣</span><div><p class="eyebrow">PERSONAL ARCHIVE / RECOVERY MODE</p><h1 id="title">INSERT DISK <b>404</b></h1></div></div>
+      <div class="rule"></div>
+      <div class="alert"><span class="alert-icon">!</span><div><strong>FILE NOT FOUND</strong><p>The address you requested isn't in this machine's directory. The file may have been moved, renamed, or never saved here.</p></div></div>
+      <div class="panel">
+        <div class="panel-head"><span>▸ DISK A: / DIRECTORY</span><span>3 ITEMS FOUND</span></div>
+        <p class="hint">Use ↑ / ↓ to select · ENTER to inspect · H for home</p>
+        <ul id="file-list" class="file-list" aria-label="Surviving files">
+          <li tabindex="0" data-file="readme"><span class="file-icon">▤</span><span>README.TXT</span><small>1.2 KB</small></li>
+          <li tabindex="-1" data-file="map"><span class="file-icon">▧</span><span>WAY_BACK.MAP</span><small>2.4 KB</small></li>
+          <li tabindex="-1" data-file="memory"><span class="file-icon">▣</span><span>LAST_MEMORY.DAT</span><small>8.0 KB</small></li>
+          <li tabindex="-1" data-file="missing" class="missing"><span class="file-icon">▨</span><span>YOUR_FILE.EXE</span><small>NOT FOUND</small></li>
+        </ul>
+        <div id="detail" class="detail" role="status" aria-live="polite">Select a file to inspect its contents.</div>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="/">⌂ RETURN TO HOME</a>
+        <button class="button" id="back-btn" type="button">↶ TRY PREVIOUS PAGE</button>
+        <button class="button" id="secret-btn" type="button">▣ CHECK DISK</button>
+      </div>
+      <div id="status" class="status" aria-live="polite">SYSTEM READY — NO DATA WILL BE MODIFIED.</div>
+      <footer><span>© 1997 DC SYSTEMS</span><span>RECOVERY UTILITY 04-C</span><span>SAFE MODE: ON</span></footer>
+    </section>
+    <div class="bezel"><span>◉</span> AMBER PHOSPHOR DISPLAY <span class="bezel-right">CONTRAST ▰▰▰▰</span></div>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
